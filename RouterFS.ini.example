@@ -1,0 +1,10 @@
+; RouterFS settings. Copy to RouterFS.ini next to the plugin, or use the "Settings" row in the plugin root.
+; The router password is NOT kept here: it goes to Total Commander's password manager.
+[RouterFS]
+; Router=192.168.31.1      empty or "auto" = the default gateway of this computer
+; SavePassword=1
+; ShowWifiPassword=1
+; DefaultColumns=1
+; Theme=auto               auto | light | dark
+; Language=auto            auto | uk | ru | en
+; Debug=0                  1 = RouterFS.log (requests without tokens and passwords)
