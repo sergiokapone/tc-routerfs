@@ -5,6 +5,7 @@
 ; SavePassword=1
 ; ShowWifiPassword=1
 ; DefaultColumns=1
+; Backend=auto             auto | xiaomi | openwrt (the router driver; auto = recognise by the login page)
 ; Theme=auto               auto | light | dark
 ; Language=auto            auto | uk | ru | en
 ; Debug=0                  1 = RouterFS.log (requests without tokens and passwords)

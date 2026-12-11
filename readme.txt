@@ -1,7 +1,8 @@
-RouterFS 0.1 - Xiaomi / Redmi router (stock firmware) as a file system in Total Commander
+RouterFS 0.2 - home router as a file system in Total Commander (drivers: Xiaomi / Redmi stock firmware, OpenWrt)
 Freeware, see LICENSE.txt.  https://github.com/sergiokapone/tc-routerfs
 
-EARLY VERSION: login and the device list work on a Mi Router 4A (firmware 3.0.24). The commands that
+EARLY VERSION: the Xiaomi driver: login and the device list work on a Mi Router 4A (firmware 3.0.24).
+The OpenWrt driver is EXPERIMENTAL: it has been tried only against a test imitation, never on a real router. The commands that
 change settings have so far been tried only against a test imitation of the router. The web API of the
 router is unofficial; other models may behave differently.
 
