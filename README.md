@@ -6,7 +6,7 @@ A file system plugin (WFX, 32 and 64 bit) for home routers. The plugin is brand-
 |---|---|
 | **Xiaomi / Redmi**, stock firmware | login and device list tried on a Mi Router 4A (firmware 3.0.24) |
 | **OpenWrt** (ubus / rpcd, LuCI images) | **experimental**: tried only against a test imitation, not on a real OpenWrt router |
-Version **0.2** · freeware · [Download](https://github.com/sergiokapone/tc-routerfs/releases/latest)
+Version **0.3** · freeware · [Download](https://github.com/sergiokapone/tc-routerfs/releases/latest)
 
 > **Early version.** The Xiaomi driver was developed with a Mi Router 4A (firmware 3.0.24), on which login and the device list work. The OpenWrt driver is experimental and has never run on a real router.
 > The commands that change settings have so far been tried only against a test imitation of the router.
@@ -28,7 +28,7 @@ Version **0.2** · freeware · [Download](https://github.com/sergiokapone/tc-rou
 - Interface: English, Ukrainian, Russian (follows Total Commander). Dark and light theme.
 
 ## Install
-Open `RouterFS-0.2.zip` in Total Commander and press Enter: TC offers to install the plugin.
+Open `RouterFS-0.3.zip` in Total Commander and press Enter: TC offers to install the plugin.
 Then open *Network Neighborhood* → **Router**. The password is asked when you first enter a folder.
 
 The router address is the default gateway of the computer; another one can be set in **Settings**, where you can also force a driver (`Backend=auto | xiaomi | openwrt`).
@@ -45,5 +45,12 @@ Passwords, keys and the serial number are masked in it, but **device names, MAC 
 external IP address are not**: look through the file and remove what you do not want to publish.
 
 ## Changelog
+### 0.3 (2026-12-15)
+- Smooth (anti-aliased) buttons and check boxes in the settings window, dark and light theme.
+- The version stored in the DLLs matches the release (0.2 still said 0.1.0.0).
+
+### 0.2 (2026-12-11)
+- Brand-neutral plugin with drivers; new experimental OpenWrt driver; settings `Backend` and `User`.
+
 ### 0.1 (2026-12-08)
 First release.
